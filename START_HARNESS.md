@@ -8,6 +8,7 @@ Ordem de leitura para quem for implementar: regras → agentes → skills → ho
 
 ## Sumário
 
+- [Documentação de referência](#documentação-de-referência)
 - [Princípio de orquestração](#princípio-de-orquestração)
 - [Quadro de Regras Básicas (Rules)](#quadro-de-regras-básicas-rules)
 - [Agentes](#agentes)
@@ -17,6 +18,34 @@ Ordem de leitura para quem for implementar: regras → agentes → skills → ho
 - [Regras de transformação](#regras-de-transformação)
 - [Layout do Harness](#layout-do-harness)
 - [Checklist de implementação](#checklist-de-implementação)
+
+---
+
+## Documentação de referência
+
+Fontes oficiais a consultar durante a geração do Harness. Na dúvida sobre uma API, **consulte a documentação antes de implementar** — não escreva de memória.
+
+| Biblioteca | Papel no projeto | Documentação |
+|---|---|---|
+| **Pydantic** v2 | Modelos e validação (`UserRaw`, `UserProcessed`) | https://docs.pydantic.dev/ |
+| **Requests** | Extração da API Random User | https://requests.readthedocs.io/ |
+| **Pandas** | Tratamento e exportação para Excel | https://pandas.pydata.org/docs/ |
+| **Ruff** | Linter e formatador — usado no Linter Hook | https://docs.astral.sh/ruff/ |
+| **Pytest** | Testes automatizados — usados no Test Hook | https://docs.pytest.org/ |
+| **Random User API** | Fonte dos dados | https://randomuser.me/ |
+
+### O que consultar em cada uma
+
+| Onde é usada | Tópicos a verificar na documentação |
+|---|---|
+| `entities/user/model.py` — **Pydantic** | Definição de modelos, tipos aninhados, validadores de campo, `model_validator`, tratamento de erro de validação (`ValidationError`), serialização (`model_dump`) |
+| `entities/user/controller.py` — **Requests** | Sessão reutilizável, parâmetros de query, timeout, políticas de retry/backoff, tratamento de status de erro |
+| `agents/io_data.py` — **Pandas** | Construção de `DataFrame` a partir de lista de dicionários, ordenação e tipagem de colunas, exportação para Excel (engine `openpyxl`), preservação de campos numéricos que devem ficar como texto (ex.: `postcode`) |
+| `.claude/settings.json` + `pyproject.toml` — **Ruff** | Configuração no `pyproject.toml`, seleção de regras, modo `--fix`, comando de formatação, códigos de saída |
+| `tests/` — **Pytest** | Fixtures, parametrização de casos, asserções, execução silenciosa (`-q`), códigos de saída, mock de HTTP sem chamada de rede |
+| Extração — **Random User API** | Parâmetros `results`, `page`, `seed`, `nat`, `inc`/`exc`; limite de registros por requisição; estrutura exata do payload de resposta |
+
+> **Random User API:** a página de documentação com todos os parâmetros e o formato de resposta fica em https://randomuser.me/documentation — é a referência para o [contrato de dados](#contrato-de-dados) e para o fixture `tests/fixtures/sample_api.json`.
 
 ---
 
