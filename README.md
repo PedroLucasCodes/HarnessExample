@@ -51,13 +51,16 @@ HarnessExample/
 ├── src/
 │   ├── entities/user/       # MVC da entidade User (model / view / controller)
 │   ├── agents/              # API REST, IO Data, Datamine
-│   ├── core/                # config, logging, exceptions
-│   └── pipeline.py          # orquestrador da rotina (entrypoint)
+│   ├── core/                # config, logging, exceptions, transforms
+│   └── pipeline.py          # orquestrador da rotina
 ├── data/
 │   ├── raw/raw_data.xlsx
 │   └── processed/processed_data.xlsx
 ├── tests/
 ├── .claude/                 # agents, skills, rules e hooks do Harness
+├── run_etl.py               # entrypoint de linha de comando
+├── pyproject.toml           # dependências, ruff e pytest
+├── CLAUDE.md                # quadro de regras
 ├── START_HARNESS.md         # diretrizes do Harness
 └── README.md
 ```
@@ -73,8 +76,18 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
 # 2. Rotina completa de ETL
-python -m src.pipeline --records 5000
+python run_etl.py --records 5000
 ```
+
+As três formas abaixo são equivalentes — todas caem no mesmo `main()` de `src/pipeline.py`:
+
+```bash
+python run_etl.py --records 5000        # script comum, da raiz do projeto
+python -m src.pipeline --records 5000   # módulo, da raiz do projeto
+harness-etl --records 5000              # console script (exige pip install -e .)
+```
+
+> `python src/pipeline.py` **não** funciona: rodar o arquivo direto coloca `src/` no `sys.path` em vez da raiz, e os imports absolutos (`src.agents`, `src.core`) não resolvem.
 
 ### Parâmetros
 
