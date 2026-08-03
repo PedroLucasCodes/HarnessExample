@@ -1,0 +1,175 @@
+{
+  "results": [
+    {
+      "gender": "female",
+      "name": { "title": "Ms", "first": "Alice", "last": "Moreau" },
+      "location": {
+        "street": { "number": 42, "name": "Rue des Lilas" },
+        "city": "Lyon",
+        "state": "Rhône",
+        "country": "France",
+        "postcode": "69003",
+        "coordinates": { "latitude": "45.7640", "longitude": "4.8357" },
+        "timezone": { "offset": "+1:00", "description": "Brussels, Copenhagen, Madrid, Paris" }
+      },
+      "email": "  Alice.Moreau@Example.COM ",
+      "login": {
+        "uuid": "0a9f7c1e-0001-4d3b-9a11-2f5c8b7e1001",
+        "username": "bluefrog123",
+        "password": "hunter2",
+        "salt": "hR8kQ2mZ",
+        "md5": "9f2c1a4b7d3e5f6081920a3b4c5d6e7f",
+        "sha1": "3f1a2b4c5d6e7f80919a2b3c4d5e6f708192a3b4",
+        "sha256": "1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f809"
+      },
+      "dob": { "date": "1991-04-12T09:12:33.123Z", "age": 34 },
+      "registered": { "date": "2015-08-01T10:00:00.000Z", "age": 9 },
+      "phone": "02-46-05-77-91",
+      "cell": "06-12-34-56-78",
+      "id": { "name": "INSEE", "value": "2910412345678" },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/1.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/women/1.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/1.jpg"
+      },
+      "nat": "FR"
+    },
+    {
+      "gender": "male",
+      "name": { "title": "", "first": "Jürgen", "last": "Müller" },
+      "location": {
+        "street": { "number": 7, "name": "Bahnhofstraße" },
+        "city": "Köln",
+        "state": "Nordrhein-Westfalen",
+        "country": "Germany",
+        "postcode": 63104,
+        "coordinates": { "latitude": "50.9375", "longitude": "6.9603" },
+        "timezone": { "offset": "+1:00", "description": "Brussels, Copenhagen, Madrid, Paris" }
+      },
+      "email": "JURGEN.MUELLER@example.de",
+      "login": {
+        "uuid": "0a9f7c1e-0002-4d3b-9a11-2f5c8b7e1002",
+        "username": "silverbear456",
+        "password": "letmein",
+        "salt": "Kd3pL9xQ",
+        "md5": "8e1b0a3c6d2e4f5970819a2b3c4d5e6f",
+        "sha1": "2e0a1b3c4d5e6f7f8091a2b3c4d5e6f70819a2b3",
+        "sha256": "0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c4b5a69788796a5b4c3d2e1f0"
+      },
+      "dob": { "date": "1978-11-30T22:04:11.000Z", "age": 46 },
+      "registered": { "date": "2011-02-17T08:30:00.000Z", "age": 14 },
+      "phone": "0221-7654321",
+      "cell": "0171-1234567",
+      "id": { "name": "SVNR", "value": "12 301178 M 567" },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/men/2.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/2.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/2.jpg"
+      },
+      "nat": "DE"
+    },
+    {
+      "gender": "male",
+      "name": { "title": "Mr", "first": "  José  ", "last": "da  Silva " },
+      "location": {
+        "street": { "number": 1024, "name": "Avenida Paulista" },
+        "city": "São Paulo",
+        "state": null,
+        "country": "Brazil",
+        "postcode": "01310-100",
+        "coordinates": { "latitude": "-23.5613", "longitude": "-46.6560" },
+        "timezone": { "offset": "-3:00", "description": "Brazil, Buenos Aires, Georgetown" }
+      },
+      "email": "jose.dasilva@example.com.br",
+      "login": {
+        "uuid": "0a9f7c1e-0003-4d3b-9a11-2f5c8b7e1003",
+        "username": "greenlion789",
+        "password": "senha123",
+        "salt": "Qw7zR1nB",
+        "md5": "7d0a9b8c1e2f3a4b5c6d7e8f90a1b2c3",
+        "sha1": "1d9e8f7a6b5c4d3e2f10a9b8c7d6e5f4a3b2c1d0",
+        "sha256": "9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6f5e4d3c2b1a0f9e8d"
+      },
+      "dob": { "date": "1985-06-05T03:45:00.000Z", "age": 40 },
+      "registered": { "date": "2019-09-23T19:15:00.000Z", "age": 5 },
+      "phone": "12",
+      "cell": "(11) 98765-4321",
+      "id": { "name": "CPF", "value": "123.456.789-00" },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/men/3.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/3.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/3.jpg"
+      },
+      "nat": "BR"
+    },
+    {
+      "gender": "female",
+      "name": { "title": "Mrs", "first": "Emily", "last": "Nguyen" },
+      "location": {
+        "street": { "number": 358, "name": "Maple Street" },
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "United States",
+        "postcode": "01234",
+        "coordinates": { "latitude": "42.3601", "longitude": "-71.0589" },
+        "timezone": { "offset": "-5:00", "description": "Eastern Time (US & Canada)" }
+      },
+      "email": "emily.nguyen@example.com",
+      "login": {
+        "uuid": "0a9f7c1e-0004-4d3b-9a11-2f5c8b7e1004",
+        "username": "tinywolf321",
+        "password": "correcthorse",
+        "salt": "Zx4vT8yH",
+        "md5": "6c9d8e7f0a1b2c3d4e5f60718293a4b5",
+        "sha1": "0c8d7e6f5a4b3c2d1e0f9a8b7c6d5e4f3a2b1c0d",
+        "sha256": "8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6f5e4d3c2b1a0f9e8d7c"
+      },
+      "dob": { "date": "1996-02-29T14:20:45.000Z", "age": 29 },
+      "registered": { "date": "2020-12-01T00:00:00.000Z", "age": 4 },
+      "phone": "(617) 555-0198",
+      "cell": "(617) 555-0142",
+      "id": { "name": "SSN", "value": "405-88-3271" },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/4.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/women/4.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/4.jpg"
+      },
+      "nat": "US"
+    },
+    {
+      "gender": "female",
+      "name": { "title": "Ms", "first": "Lucía", "last": "Fernández" },
+      "location": {
+        "street": { "number": 88, "name": "Calle Mayor" },
+        "city": "Madrid",
+        "state": "Comunidad de Madrid",
+        "country": "Spain",
+        "postcode": "28013",
+        "coordinates": { "latitude": "40.4168", "longitude": "-3.7038" },
+        "timezone": { "offset": "+1:00", "description": "Brussels, Copenhagen, Madrid, Paris" }
+      },
+      "email": "lucia.fernandez@example",
+      "login": {
+        "uuid": "0a9f7c1e-0005-4d3b-9a11-2f5c8b7e1005",
+        "username": "redpanda654",
+        "password": "trustno1",
+        "salt": "Nm2sV6wE",
+        "md5": "5b8c7d6e9f0a1b2c3d4e5f60718293a4",
+        "sha1": "9b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c",
+        "sha256": "7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6f5e4d3c2b1a0f9e8d7c6b"
+      },
+      "dob": { "date": "1988-07-19T11:05:00.000Z", "age": 37 },
+      "registered": { "date": "2013-04-08T16:45:00.000Z", "age": 12 },
+      "phone": "912-345-678",
+      "cell": "612-345-678",
+      "id": { "name": "DNI", "value": "12345678-Z" },
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/women/5.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/women/5.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/women/5.jpg"
+      },
+      "nat": "ES"
+    }
+  ],
+  "info": { "seed": "harness-etl", "results": 5, "page": 1, "version": "1.4" }
+}

@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Artefatos gerados pelo pipeline (o raw_data.xlsx carrega o payload original, com senha em claro)
+data/

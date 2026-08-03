@@ -3,8 +3,14 @@
     "Stop": [
       {
         "hooks": [
-          { "type": "command", "command": "ruff check --fix . && ruff format ." },
-          { "type": "command", "command": "pytest -q" }
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && export PATH=\"$CLAUDE_PROJECT_DIR/.venv/bin:$PATH\" && ruff check --fix . && ruff format ."
+          },
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && export PATH=\"$CLAUDE_PROJECT_DIR/.venv/bin:$PATH\" && pytest -q"
+          }
         ]
       }
     ]

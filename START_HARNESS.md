@@ -259,6 +259,8 @@ pytest -q
 
 Os dois comandos ficam no mesmo bloco `Stop` e executam em ordem: linter primeiro, testes depois. Exit code diferente de zero **reprova a entrega** — a correção é feita e o ciclo reexecutado antes de considerar a rotina concluída.
 
+> No arquivo real, cada comando é prefixado por `cd "$CLAUDE_PROJECT_DIR" && export PATH="$CLAUDE_PROJECT_DIR/.venv/bin:$PATH"`, para que `ruff` e `pytest` resolvam no ambiente do projeto mesmo quando o `.venv` não estiver ativado na sessão. Os comandos em si são exatamente os acima.
+
 ---
 
 ## Contrato de dados

@@ -73,8 +73,18 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
 # 2. Rotina completa de ETL
-python -m src.pipeline --records 5000
+python run_etl.py --records 5000
 ```
+
+As três formas abaixo são equivalentes — todas caem no mesmo `main()` de `src/pipeline.py`:
+
+```bash
+python run_etl.py --records 5000        # script comum, da raiz do projeto
+python -m src.pipeline --records 5000   # módulo, da raiz do projeto
+harness-etl --records 5000              # console script (exige pip install -e .)
+```
+
+> `python src/pipeline.py` **não** funciona: rodar o arquivo direto coloca `src/` no `sys.path` em vez da raiz, e os imports absolutos (`src.agents`, `src.core`) não resolvem.
 
 ### Parâmetros
 
