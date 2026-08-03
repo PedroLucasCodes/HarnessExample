@@ -51,13 +51,16 @@ HarnessExample/
 ├── src/
 │   ├── entities/user/       # MVC da entidade User (model / view / controller)
 │   ├── agents/              # API REST, IO Data, Datamine
-│   ├── core/                # config, logging, exceptions
-│   └── pipeline.py          # orquestrador da rotina (entrypoint)
+│   ├── core/                # config, logging, exceptions, transforms
+│   └── pipeline.py          # orquestrador da rotina
 ├── data/
 │   ├── raw/raw_data.xlsx
 │   └── processed/processed_data.xlsx
 ├── tests/
 ├── .claude/                 # agents, skills, rules e hooks do Harness
+├── run_etl.py               # entrypoint de linha de comando
+├── pyproject.toml           # dependências, ruff e pytest
+├── CLAUDE.md                # quadro de regras
 ├── START_HARNESS.md         # diretrizes do Harness
 └── README.md
 ```
