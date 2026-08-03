@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "ruff check --fix . && ruff format ." },
+          { "type": "command", "command": "pytest -q" }
+        ]
+      }
+    ]
+  }
+}

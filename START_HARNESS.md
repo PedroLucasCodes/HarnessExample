@@ -80,6 +80,18 @@ flowchart TD
 
 Regras numeradas para serem **citáveis**: o Review Agent reprova apontando o identificador (ex.: "viola D1").
 
+O quadro completo vive no `CLAUDE.md` e vale para o projeto inteiro. Além dele, `.claude/rules/` traz **rules por caminho** — arquivos com `paths:` no frontmatter, carregados apenas quando um arquivo correspondente entra em contexto:
+
+| Arquivo | Escopo | Rules que detalha |
+|---|---|---|
+| `python.md` | todo `.py` + `pyproject.toml` | C1, C2, C4, C5, C6 |
+| `entities.md` | `src/entities/**` | A2, A3, C1, D6 |
+| `agents.md` | `src/agents/**` | A1, A4, A5, C3, C5, D1–D5 |
+| `orchestration.md` | `src/pipeline.py`, `src/core/**` | A5, A6, C4, C5, D5, D6 |
+| `tests.md` | `tests/**` | T1, T2, T3, T4 |
+
+A divisão de trabalho: o `CLAUDE.md` diz **qual é a regra**; a rule de caminho diz **como ela se aplica naquele arquivo**.
+
 ### A — Arquitetura
 
 | # | Regra |
@@ -317,6 +329,12 @@ Cada item corresponde a um teste dedicado em `tests/test_transform.py` (regra T1
 ├── skills/
 │   ├── mvc/SKILL.md
 │   └── datamine/SKILL.md
+├── rules/                 # rules por caminho (frontmatter `paths:`)
+│   ├── python.md
+│   ├── entities.md
+│   ├── agents.md
+│   ├── orchestration.md
+│   └── tests.md
 └── settings.json          # hooks no evento Stop
 CLAUDE.md                  # quadro de regras (espelha a seção Rules deste documento)
 ```
@@ -328,6 +346,7 @@ CLAUDE.md                  # quadro de regras (espelha a seção Rules deste doc
 - [ ] `CLAUDE.md` com o quadro de regras A/C/D/T
 - [ ] `.claude/settings.json` com Linter Hook e Test Hook no evento `Stop`
 - [ ] `.claude/skills/mvc/SKILL.md` e `.claude/skills/datamine/SKILL.md`
+- [ ] `.claude/rules/` — as 5 rules por caminho (`python`, `entities`, `agents`, `orchestration`, `tests`)
 - [ ] Os 4 agentes em `.claude/agents/`
 - [ ] `src/entities/user/` — `model.py`, `view.py`, `controller.py`
 - [ ] `src/core/` — `config.py`, `logging.py`, `exceptions.py`

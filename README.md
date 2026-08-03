@@ -57,7 +57,7 @@ HarnessExample/
 │   ├── raw/raw_data.xlsx
 │   └── processed/processed_data.xlsx
 ├── tests/
-├── .claude/                 # agents, skills e hooks do Harness
+├── .claude/                 # agents, skills, rules e hooks do Harness
 ├── START_HARNESS.md         # diretrizes do Harness
 └── README.md
 ```
